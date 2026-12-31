@@ -32,7 +32,7 @@ This stage report proves an unconditional lower bound of $11M/50$ good indices p
 
 **Han Xue · 2027-01-01 · Verified negative knowledge**
 
-从实际素数集出发，在指定偶数 $N$ 处删除全部双素数表示对，再以两端均为合数的替换元素补回；新集合保持 $N$ 的表示数为零，同时精确恢复总基数、模 $W=\operatorname{lcm}(1,\dots,\lfloor c\log N\rfloor)=N^{c+o(1)}$（$0<c<1/4$）的所有剩余类计数和有限 Fourier 系数，并精确恢复约 $N^{1/4}$ 个宏观分箱中的局部计数。
+从实际素数集出发，在指定偶数 $N$ 处删除全部双素数表示对，再以两端均为合数的替换元素补回；新集合保持 $N$ 的表示数为零，同时精确恢复总基数、模 $W=\mathrm{lcm}(1,\dots,\lfloor c\log N\rfloor)=N^{c+o(1)}$（$0<c<1/4$）的所有剩余类计数和有限 Fourier 系数，并精确恢复约 $N^{1/4}$ 个宏观分箱中的局部计数。
 
 This negative-knowledge paper constructs exact finite compensations that kill all prime-pair weight at a prescribed $N$ while preserving a large family of global, modular, Fourier, and local-bin statistics. It limits generic rank-zero propagation arguments; it does **not** create a counterexample among the actual integers or disprove Goldbach.
 
