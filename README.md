@@ -36,6 +36,14 @@ This stage report proves an unconditional lower bound of $11M/50$ good indices p
 
 This negative-knowledge paper constructs exact finite compensations that kill all prime-pair weight at a prescribed $N$ while preserving a large family of global, modular, Fourier, and local-bin statistics. It limits generic rank-zero propagation arguments; it does **not** create a counterexample among the actual integers or disprove Goldbach.
 
+### [四、Chen 权重半素数污染的逐点修复障碍 · A quantitative obstruction to pointwise semiprime-pollution repair in the Chen–Goldbach weight](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/chen-average-pollution-obstruction.md)
+
+**Han Xue · 2027-01-01 · Verified negative knowledge**
+
+对现有 Chen 切换权重中由两个素数乘积形成的污染项 $W_{R_2}(N)$，证明对每个 $c<1/24$，每个充分大二进块都有偶数 $N$ 满足 $W_{R_2}(N)>c\,MS(N)$；取 $c=1/30$ 得到严格有理链 $26/1000<1/30<1/24$。因此该权重的已认证正余量不能靠统一逐点污染上界修补。有限 Euler 上界、加权矩形计数、负权误差与最终定理均经 Lean 4.37 内核验收。
+
+This verified negative result rules out repairing the existing Chen weight by a uniform pointwise bound on its semiprime pollution with constant below $1/24$, including the certified margin $26/1000$. It does **not** refute Chen's theorem or produce an actual counterexample to Goldbach.
+
 **形式化仓库与源码 · Audited artifacts:** [prime-pattern-results](https://github.com/murongyunye/prime-pattern-results) — 论文索引见 [`paper/README.md`](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/README.md)。仓库提供相关 Lean 4.37 源码、审计文件、`SHA256SUMS.txt` 与精确复验范围；它是源码快照，不宣称为一键构建整个历史环境的发行包。
 
 ## 研究纲领与早期预印本 · Programme and Earlier Preprints
