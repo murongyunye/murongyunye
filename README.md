@@ -1,20 +1,52 @@
 # 薛涵 · Xue Han
 
-**独立研究者 · Independent Researcher**
+**独立研究者 · Independent Researcher**  
+ORCID: [0009-0004-9277-208X](https://orcid.org/0009-0004-9277-208X)
 
-我关注解析数论与形式化数学，探索如何用人工智能辅助数学研究。
+我研究解析数论与形式化数学：关注素数模式中的奇偶障碍、筛法与圆法／Fourier 估计，以及如何用人工智能辅助数学研究，并由 Lean 内核独立检验证明。
 
-My research interests include analytic number theory, formalized mathematics, and AI-assisted mathematical research.
+My research interests include analytic number theory, formalized mathematics, and AI-assisted mathematical research, with emphasis on the parity barrier, sieve methods, Fourier and circle-method estimates, and machine-checked proofs in Lean.
 
-## 预印本 · Preprints
+> **研究范围 · Scope.** 以下严格区分已通过 Lean 4.37 独立复编与公理审计的定理、明确条件的归约和负知识。当前工作**没有**证明逐点强 Goldbach、孪生素数、无穷多 $n^2+1$ 素数或逐点 Legendre 猜想；UPP 仍是研究纲领与猜想，不是已证定理。  
+> The entries below distinguish kernel-audited theorems, conditional reductions, and rigorous negative results. None proves the pointwise strong Goldbach, twin-prime, $n^2+1$, or Legendre conjectures; UPP remains a research programme, not a proved theorem.
+
+## 近期阶段论文 · Recent Stage Papers（2027-01-01）
+
+### [一、比较性密度一：实际素数对在几乎处处超过粗半素数代理 · Unconditional comparison density one for prime pairs and coarse squarefree semiprimes](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/comparison-density-one.md)
+
+**Han Xue · 2027-01-01 · Lean 4.37 formalization companion**
+
+令 $G_{\mathrm{pair}}(N)$ 为偶数 $N$ 的有序双素数表示数，$H_{\mathrm{pair}}(N)$ 为特定粗平方自由半素数权的有序卷积。论文证明了无条件全频 Fourier 界，并推出：对任意 $\delta>0$，每个充分大二进块 $[X,2X)$ 中满足 $H_{\mathrm{pair}}(N)\ge G_{\mathrm{pair}}(N)$ 的偶数占比小于 $\delta$；进一步有显式 $O(X/\log X)$ 例外率。
+
+This paper proves an unconditional full-frequency Fourier estimate and deduces that, at density-one many even integers in every sufficiently large dyadic block, the actual ordered prime-pair count strictly exceeds this explicit coarse squarefree-semiprime convolution. It is a comparison theorem, **not** a pointwise proof of Goldbach or a proof of UPP.
+
+### [二、平方区间素数的无条件正密度 · Unconditional positive density for primes in short square intervals](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/legendre-short-interval-density.md)
+
+**Han Xue · 2027-01-01 · Stage report and Lean 4.37 companion**
+
+无条件证明每个充分大的二进块 $[M,2M)$ 中，至少有 $\frac{11}{50}M$ 个整数 $n$ 使 $(n^2,(n+1)^2)$ 含有素数；并给出短区间三次方差界 $\sum_{n<M}(\psi_I(n)-2n)^2\le(12+o(1))M^3$、高阶偶数矩估计，以及通向密度一的条件均值平方桥。
+
+This stage report proves an unconditional lower bound of $11M/50$ good indices per sufficiently large dyadic block, sharpens the cubic short-interval mean-square estimate, and records conditional density-one reductions. It does **not** establish Legendre's conjecture for every interval.
+
+### [三、增长模数精确补偿与通用零秩传播障碍 · Exact growing-modulus compensation at a prescribed zero](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/growing-modulus-compensation-barrier.md)
+
+**Han Xue · 2027-01-01 · Verified negative knowledge**
+
+从实际素数集出发，在指定偶数 $N$ 处删除全部双素数表示对，再以两端均为合数的替换元素补回；新集合保持 $N$ 的表示数为零，同时精确恢复总基数、模 $W=\operatorname{lcm}(1,\dots,\lfloor c\log N\rfloor)=N^{c+o(1)}$（$0<c<1/4$）的所有剩余类计数和有限 Fourier 系数，并精确恢复约 $N^{1/4}$ 个宏观分箱中的局部计数。
+
+This negative-knowledge paper constructs exact finite compensations that kill all prime-pair weight at a prescribed $N$ while preserving a large family of global, modular, Fourier, and local-bin statistics. It limits generic rank-zero propagation arguments; it does **not** create a counterexample among the actual integers or disprove Goldbach.
+
+**形式化仓库与源码 · Audited artifacts:** [prime-pattern-results](https://github.com/murongyunye/prime-pattern-results) — 论文索引见 [`paper/README.md`](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/README.md)。仓库提供相关 Lean 4.37 源码、审计文件、`SHA256SUMS.txt` 与精确复验范围；它是源码快照，不宣称为一键构建整个历史环境的发行包。
+
+## 研究纲领与早期预印本 · Programme and Earlier Preprints
 
 ### [统一素数模式正性原理 · The Unified Prime-Pattern Positivity Principle (UPP)](https://zenodo.org/records/25739208)
 
 薛涵 · Xue Han · Zenodo · 2026 · v1.0
 
-提出一个统一的局部—整体猜想框架，探讨孪生素数、强哥德巴赫猜想、形如 $n^2+1$ 的素数与勒让德猜想。文中给出条件推论，未声称无条件证明朗道四问。
+提出一个统一的局部—整体猜想框架，探讨孪生素数、强哥德巴赫猜想、形如 $n^2+1$ 的素数与勒让德猜想。文中给出条件推论，未声称无条件证明朗道四问；它是长期研究纲领与猜想框架，不是已证定理。
 
-This preprint proposes a conjectural local–global framework for twin primes, Goldbach representations, primes of the form $n^2+1$, and primes between consecutive squares. The implications are conditional; the paper does not claim to solve Landau’s four problems.
+This preprint proposes a conjectural local–global framework for twin primes, Goldbach representations, primes of the form $n^2+1$, and primes between consecutive squares. The implications are conditional; it is a research programme and does not prove Landau’s four problems.
 
 [![DOI: 10.5281/zenodo.25739208](https://zenodo.org/badge/DOI/10.5281/zenodo.25739208.svg)](https://doi.org/10.5281/zenodo.25739208)
 
