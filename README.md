@@ -10,7 +10,7 @@ My research interests include analytic number theory, formalized mathematics, an
 > **研究范围 · Scope.** 以下严格区分已通过 Lean 4.37 独立复编与公理审计的定理、明确条件的归约和负知识。当前工作**没有**证明逐点强 Goldbach、孪生素数、无穷多 $n^2+1$ 素数或逐点 Legendre 猜想；UPP 仍是研究纲领与猜想，不是已证定理。  
 > The entries below distinguish kernel-audited theorems, conditional reductions, and rigorous negative results. None proves the pointwise strong Goldbach, twin-prime, $n^2+1$, or Legendre conjectures; UPP remains a research programme, not a proved theorem.
 
-## 近期阶段论文 · Recent Stage Papers（2027-01-01）
+## 近期阶段论文与预印本 · Recent Stage Papers and Preprints（2027-01-01 / 2027-01-02）
 
 ### [一、比较性密度一：实际素数对在几乎处处超过粗半素数代理 · Unconditional comparison density one for prime pairs and coarse squarefree semiprimes](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/comparison-density-one.md)
 
@@ -48,9 +48,35 @@ This verified negative result rules out repairing the existing Chen weight by a 
 
 **Han Xue · 2027-01-01 · Stage progress and signed diagnostic**
 
-由显式一致 Fourier 界证明 Goldbach 比较异常数上界 \(C X/\log X\)；若 Fourier 界达到 \(O(X/\log^pX)\)，异常率精确变为 \(O(X/\log^{2p-3}X)\)，同时定位当前证明链停在 \(p=2\) 的两处独立解析瓶颈。另以 Lean 内核验证有号恒等式 \((B-cP)*(B-cP)=H-2cJ+c^2G\)、\(P*(B-cP)=J-cG\) 与精确小反例：主项正或 \(D*D\ge0\) 单独都不能推出素数对存在。§8 附录进一步证明 \(2cJ-H\) 的偶数和具有正主项 \(c^2X^2/(2\log^2X)\)、\(D*D\) 同尺度均值为零，且每个充分大二进块存在偶数具有显式正主项下界；这是平均与存在性，仍未证逐点 \(K1\)。有限数值扫描与定理分层标注；不是逐点 Goldbach。**
+由显式一致 Fourier 界证明 Goldbach 比较异常数上界 $C X/\log X$；若 Fourier 界达到 $O(X/\log^pX)$，异常率精确变为 $O(X/\log^{2p-3}X)$，同时定位当前证明链停在 $p=2$ 的两处独立解析瓶颈。另以 Lean 内核验证有号恒等式 $(B-cP)*(B-cP)=H-2cJ+c^2G$、$P*(B-cP)=J-cG$ 与精确小反例：主项正或 $D*D\ge0$ 单独都不能推出素数对存在。§8 附录进一步证明 $2cJ-H$ 的偶数和具有正主项 $c^2X^2/(2\log^2X)$、$D*D$ 同尺度均值为零，且每个充分大二进块存在偶数具有显式正主项下界；这是平均与存在性，仍未证逐点 $K1$。有限数值扫描与定理分层标注；不是逐点 Goldbach。**
 
 **形式化仓库与源码 · Audited artifacts:** [prime-pattern-results](https://github.com/murongyunye/prime-pattern-results) — 论文索引见 [`paper/README.md`](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/README.md)。仓库提供相关 Lean 4.37 源码、审计文件、`SHA256SUMS.txt` 与精确复验范围；它是源码快照，不宣称为一键构建整个历史环境的发行包。
+
+### [六、有号 Type-II 盒预算与目标定向删除 · Signed Type-II boxes and a target-directed deletion obstruction for coarse semiprime weights](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/signed-type-ii-boxes-and-targeted-deletion.md)
+
+**Han Xue · 2027-01-01 · Verified identities and negative knowledge**
+
+把有号卷积 $BD=B*(B-cP)=H-cJ$ 精确重排为满足 $q<r<q^2$ 的素数对求和，给出有限盒预算判据；证明每个充分大二进块存在偶数使 $P*B(N)>0$。构造保持 $G,H$ 不变而令 $J$ 归零的目标定向删除模型，并确定保持 $B$ 的立方阈值 $p>(2X)^{2/3}$。合成模型不是实际素数反例，文章不证明逐点 Goldbach。
+
+This paper records exact signed pair-set and box identities, dyadic existence for $P*B(N)>0$, a synthetic target-directed deletion countermodel, and the sharp cubic protection threshold. It is not a pointwise proof of Goldbach.
+
+### [七、有号缺陷、障碍证书与二元 Goldbach 的阶段综述 · Signed defects, obstruction certificates, and partial progress toward binary Goldbach](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/comprehensive-stage-survey-2027-01-02.md)
+
+**Han Xue · 2027-01-02 · Comprehensive stage survey**
+
+汇总已独立审计的比较性密度一与定量例外、有号缺陷恒等式、目标定向删除、Stage4 容量／匹配与筛法障碍、有限张量／窗／通信反例，以及早期 $L$ 路线找回的工具族；严格分层列明核验定理、有限诊断、条件输入和开放墙。不是逐点 Goldbach 或 UPP 证明。
+
+A comprehensive map of the validated positive and negative results, separating kernel-checked theorems, finite diagnostics, conditional inputs, and open barriers.
+
+## 最新猜想预印本 · New Conjecture Preprint（2027-01-02）
+
+### [筛到最后一层，素数还剩多少？——素数模式的末端因子分布猜想 · Terminal-Band Distribution Conjecture for Prime-Pattern Systems](https://github.com/murongyunye/terminal-band-conjecture)
+
+**薛涵 · Han Xue，Astra 协助推导、计算与撰稿 · 预印本 v0.1 · 2027-01-02**
+
+令整数沿若干多项式模式同时取值，先筛到每个值自身的立方根并剔除平方值；幸存非素数恰为两个不同素数之积。本文提出在明确规定的模式族与容量条件下，记录较小素因子对数位置的**末端因子分带分布猜想**，给出基于素数定理的无条件平均基准、对朗道四题的条件推论，以及可复现的有限枚举脚本。
+
+This preprint formulates a terminal-band distribution conjecture for surviving polynomial prime-pattern rows, with an unconditional average benchmark from the prime number theorem and a dependency-free finite probe. It is a conjecture paper, **not** a proof of Goldbach, twin primes, $n^2+1$, or Legendre, and has not been formally verified in Lean.
 
 ## 研究纲领与早期预印本 · Programme and Earlier Preprints
 
