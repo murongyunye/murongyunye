@@ -48,7 +48,7 @@ This verified negative result rules out repairing the existing Chen weight by a 
 
 **Han Xue · 2027-01-01 · Stage progress and signed diagnostic**
 
-由显式一致 Fourier 界证明 Goldbach 比较异常数上界 \(C X/\log X\)；若 Fourier 界达到 \(O(X/\log^pX)\)，异常率精确变为 \(O(X/\log^{2p-3}X)\)，同时定位当前证明链停在 \(p=2\) 的两处独立解析瓶颈。另以 Lean 内核验证有号恒等式 \((B-cP)*(B-cP)=H-2cJ+c^2G\)、\(P*(B-cP)=J-cG\) 与精确小反例：主项正或 \(D*D\ge0\) 单独都不能推出素数对存在。有限数值扫描与定理分层标注；不是逐点 Goldbach。**
+由显式一致 Fourier 界证明 Goldbach 比较异常数上界 \(C X/\log X\)；若 Fourier 界达到 \(O(X/\log^pX)\)，异常率精确变为 \(O(X/\log^{2p-3}X)\)，同时定位当前证明链停在 \(p=2\) 的两处独立解析瓶颈。另以 Lean 内核验证有号恒等式 \((B-cP)*(B-cP)=H-2cJ+c^2G\)、\(P*(B-cP)=J-cG\) 与精确小反例：主项正或 \(D*D\ge0\) 单独都不能推出素数对存在。§8 附录进一步证明 \(2cJ-H\) 的偶数和具有正主项 \(c^2X^2/(2\log^2X)\)、\(D*D\) 同尺度均值为零，且每个充分大二进块存在偶数具有显式正主项下界；这是平均与存在性，仍未证逐点 \(K1\)。有限数值扫描与定理分层标注；不是逐点 Goldbach。**
 
 **形式化仓库与源码 · Audited artifacts:** [prime-pattern-results](https://github.com/murongyunye/prime-pattern-results) — 论文索引见 [`paper/README.md`](https://github.com/murongyunye/prime-pattern-results/blob/main/paper/README.md)。仓库提供相关 Lean 4.37 源码、审计文件、`SHA256SUMS.txt` 与精确复验范围；它是源码快照，不宣称为一键构建整个历史环境的发行包。
 
